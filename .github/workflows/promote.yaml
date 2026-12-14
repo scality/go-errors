@@ -8,6 +8,6 @@ on:
 
 jobs:
   create-release:
-    uses: scality/workflows/.github/workflows/promote.yaml@8a64deedd83de49a16e1c87b2d125a7fa5d222cd # v2.15.0
+    uses: scality/workflows/.github/workflows/promote.yaml@bcbf0601cfb599206037276a42b51f5ffb8ad850 # v2.15.1
     permissions:
       contents: write
